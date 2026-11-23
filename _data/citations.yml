@@ -1,11 +1,18 @@
 openalex:
   author_id: A5073888048
   author_name: Gabriel Castrillón
-  citation_count: 1372
-  works_count: 80
-  retrieved_works_count: 49
-  updated_at: '2026-11-16T12:45:50Z'
+  citation_count: 1475
+  works_count: 81
+  retrieved_works_count: 50
+  updated_at: '2026-11-23T14:39:32Z'
 works:
+- openalex_id: W7237106551
+  doi: 10.64898/2026.11.17.26368289
+  title: Generative Deep Learning Maps Brain Oxygen Metabolism and Its Age-Related
+    Decline from Two Standard Noninvasive MRI Scans
+  publication_date: '2026-11-19'
+  type: preprint
+  citation_count: 0
 - openalex_id: W7215906360
   doi: 10.18112/openneuro.ds008786.v1.1.0
   title: Region-specific uncoupling of oxygen and glucose metabolism in the human
@@ -33,7 +40,7 @@ works:
     to neurodegeneration
   publication_date: '2026-06-22'
   type: article
-  citation_count: 1
+  citation_count: 2
 - openalex_id: W7162749783
   doi: 10.64898/2026.05.28.728560
   title: Neural energy metabolism encodes directed communication across the human
@@ -47,14 +54,14 @@ works:
     human cortex
   publication_date: '2026-02-10'
   type: article
-  citation_count: 8
+  citation_count: 9
 - openalex_id: W7124155432
   doi: 10.1016/j.psyneuen.2026.107759
   title: Linking allostatic load, heart rate variability and brain functional networks
     and structures in healthy men
   publication_date: '2026-01-14'
   type: article
-  citation_count: 2
+  citation_count: 4
 - openalex_id: W7126159932
   doi: 10.18112/openneuro.ds004513.v1.0.6
   title: The energetic costs of the human connectome
@@ -66,7 +73,7 @@ works:
   title: BOLD signal changes can oppose oxygen metabolism across the human cortex
   publication_date: '2026-01-01'
   type: dataset
-  citation_count: 0
+  citation_count: 1
 - openalex_id: W7140101585
   doi: 10.18112/openneuro.ds007549.v1.0.0
   title: Two distinct modes of hemodynamic responses in the human brain
@@ -84,20 +91,20 @@ works:
   title: BOLD signal changes can oppose oxygen metabolism across the human cortex
   publication_date: '2025-12-16'
   type: article
-  citation_count: 59
+  citation_count: 71
 - openalex_id: W4404334434
   doi: 10.1162/netn_a_00425
   title: The control costs of human brain dynamics
-  publication_date: '2024-11-13'
+  publication_date: '2025-03-03'
   type: article
-  citation_count: 29
+  citation_count: 30
 - openalex_id: W4403376232
   doi: 10.1101/2024.10.11.617828
   title: Region-specific uncoupling of oxygen and glucose metabolism in the human
     cortex during visual stimulation
   publication_date: '2024-10-12'
   type: preprint
-  citation_count: 3
+  citation_count: 4
 - openalex_id: W4392132926
   doi: 10.1016/j.psyneuen.2024.107003
   title: Sympathovagal quotient and resting-state functional connectivity of control
@@ -111,7 +118,7 @@ works:
     and cognition
   publication_date: '2023-12-13'
   type: article
-  citation_count: 112
+  citation_count: 120
 - openalex_id: W4380894046
   doi: 10.1002/alz.068199
   title: 'Decreased functional integration in higher‐order association areas in individuals
@@ -124,9 +131,9 @@ works:
   doi: 10.1007/978-3-031-29783-0_2
   title: Classification of Focused Perturbations Using Time-Variant Functional Connectivity
     with rs-fmri
-  publication_date: '2023-03-30'
+  publication_date: '2023-03-31'
   type: conference-paper
-  citation_count: 1
+  citation_count: 2
 - openalex_id: W4312408828
   doi: 10.1109/colcaci56938.2022.9905283
   title: Automatic detection of brain states using time varying functional connectivity
@@ -147,14 +154,14 @@ works:
     in extended pedigrees from population isolates
   publication_date: '2020-02-24'
   type: article
-  citation_count: 36
+  citation_count: 38
 - openalex_id: W3004412340
   doi: 10.1126/sciadv.aay2739
   title: The physiological effects of noninvasive brain stimulation fundamentally
     differ across the human cortex
   publication_date: '2020-01-31'
   type: article
-  citation_count: 124
+  citation_count: 131
 - openalex_id: W2982074655
   doi: 10.21500/20112084.3971
   title: 'Rostral Middle Frontal Volumetric Differences in Bipolar Offspring versus
@@ -169,13 +176,13 @@ works:
     cortex – a combined rTMS-fMRI approach
   publication_date: '2019-01-22'
   type: article
-  citation_count: 0
+  citation_count: 1
 - openalex_id: W2952862024
   doi: 10.1016/j.ajhg.2018.09.013
   title: Understanding the Hidden Complexity of Latin American Population Isolates
   publication_date: '2018-10-25'
   type: article
-  citation_count: 62
+  citation_count: 67
 - openalex_id: W2896463690
   doi: 10.1097/wnp.0000000000000528
   title: 'Intranetwork and Internetwork Effects of Navigated Transcranial Magnetic
@@ -183,7 +190,7 @@ works:
     Prefrontal Cortex: A Combined rTMS–fMRI Approach'
   publication_date: '2018-10-18'
   type: article
-  citation_count: 21
+  citation_count: 22
 - openalex_id: W2751501952
   doi: 10.1212/wnl.0000000000004533
   title: Subjective memory complaints in preclinical autosomal dominant Alzheimer
@@ -213,7 +220,7 @@ works:
     bipolar I disorder patients compared with unmedicated patients and healthy subjects
   publication_date: '2017-02-01'
   type: article
-  citation_count: 82
+  citation_count: 86
 - openalex_id: W2533873482
   doi: 10.1016/j.jaac.2016.09.085
   title: 2.19 NEUROANATOMICAL CHARACTERIZATION OF AFFECTED AND UNAFFECTED ADOLESCENTS
@@ -227,26 +234,26 @@ works:
     human brain
   publication_date: '2015-12-28'
   type: article
-  citation_count: 124
+  citation_count: 134
 - openalex_id: W2219586409
   doi: 10.1073/pnas.1513525113
   title: Genetic contributions to circadian activity rhythm and sleep pattern phenotypes
     in pedigrees segregating for severe bipolar disorder
   publication_date: '2015-12-28'
   type: article
-  citation_count: 90
+  citation_count: 92
 - openalex_id: W2201637961
   doi: 10.1371/journal.pone.0136961
   title: Evaluation of Multiband EPI Acquisitions for Resting State fMRI
   publication_date: '2015-09-16'
   type: article
-  citation_count: 105
+  citation_count: 117
 - openalex_id: W2212096975
   doi: 10.3233/jad-150214
   title: Successful Scene Encoding in Presymptomatic Early-Onset Alzheimer’s Disease
   publication_date: '2015-08-11'
   type: article
-  citation_count: 7
+  citation_count: 8
 - openalex_id: W2474108802
   doi: 10.1016/j.jalz.2015.06.972
   title: 'P3‐104: Associations between subjective memory complaints and hippocampal
@@ -266,33 +273,33 @@ works:
   title: Learning with multi-site fMRI graph data
   publication_date: '2014-11-01'
   type: conference-paper
-  citation_count: 8
+  citation_count: 9
 - openalex_id: W1996801244
   doi: 10.1001/jamapsychiatry.2013.4100
   title: Multisystem Component Phenotypes of Bipolar Disorder for Genetic Investigations
     of Extended Pedigrees
   publication_date: '2014-02-12'
   type: article
-  citation_count: 122
+  citation_count: 126
 - openalex_id: W2889969493
   doi: 10.13140/2.1.1951.9363
   title: COMPUTERIZED RADIOLOGY SCHEDULING SUPPORT USING A RULES ENGINE
   publication_date: '2014-01-01'
   type: article
-  citation_count: 0
+  citation_count: 1
 - openalex_id: W2123120430
   doi: 10.1002/jmri.24203
   title: Assessment of cardiac volumes using an isotropic whole‐heart dual cardiac
     phase sequence in pediatric patients
   publication_date: '2013-05-30'
   type: article
-  citation_count: 17
+  citation_count: 18
 - openalex_id: W2127128912
   doi: 10.4067/s0717-93082013000300005
   title: Angiografía no contrastada con "Arterial Spin Labeling"
   publication_date: '2013-01-01'
   type: article
-  citation_count: 0
+  citation_count: 1
 - openalex_id: W2121061714
   doi: 10.1016/j.jalz.2012.05.091
   title: 'IC‐P‐058: Encoding of novel complex visual scenes in presymptomatic Alzheimer''s
@@ -313,7 +320,7 @@ works:
     Objects'
   publication_date: '2012-03-08'
   type: article
-  citation_count: 26
+  citation_count: 30
 - openalex_id: W2018252971
   doi: 10.1016/s0034-7450(14)60195-5
   title: Efecto de la medicación en los patrones de activación cerebral en resonancia
@@ -327,7 +334,7 @@ works:
   title: Hippocampal hyperactivation in presymptomatic familial Alzheimer's disease
   publication_date: '2010-12-01'
   type: article
-  citation_count: 264
+  citation_count: 280
 - openalex_id: W2125715308
   doi: 10.1016/s0034-7450(14)60220-1
   title: Diferencias en la resonancia magnética funcional en pacientes con trastorno
@@ -337,7 +344,7 @@ works:
     Psiquiatría del Dr. Andrés Correa, Universidad de Antioquia, 2010.
   publication_date: '2010-09-01'
   type: article
-  citation_count: 6
+  citation_count: 7
 - openalex_id: W7206943295
   doi: null
   title: Differences in Functional Magnetic Resonance Imaging of Bipolar Patients
