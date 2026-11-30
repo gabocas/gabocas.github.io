@@ -1,10 +1,10 @@
 openalex:
   author_id: A5073888048
   author_name: Gabriel Castrillón
-  citation_count: 1475
+  citation_count: 1457
   works_count: 81
   retrieved_works_count: 50
-  updated_at: '2026-11-23T14:39:32Z'
+  updated_at: '2026-11-30T15:28:03Z'
 works:
 - openalex_id: W7237106551
   doi: 10.64898/2026.11.17.26368289
@@ -91,13 +91,13 @@ works:
   title: BOLD signal changes can oppose oxygen metabolism across the human cortex
   publication_date: '2025-12-16'
   type: article
-  citation_count: 71
+  citation_count: 73
 - openalex_id: W4404334434
   doi: 10.1162/netn_a_00425
   title: The control costs of human brain dynamics
   publication_date: '2025-03-03'
   type: article
-  citation_count: 30
+  citation_count: 29
 - openalex_id: W4403376232
   doi: 10.1101/2024.10.11.617828
   title: Region-specific uncoupling of oxygen and glucose metabolism in the human
@@ -118,14 +118,14 @@ works:
     and cognition
   publication_date: '2023-12-13'
   type: article
-  citation_count: 120
+  citation_count: 117
 - openalex_id: W4380894046
   doi: 10.1002/alz.068199
   title: 'Decreased functional integration in higher‐order association areas in individuals
     with autosomal‐dominant Alzheimer’s disease: Findings from the Colombia‐Boston
     (COLBOS) biomarker study'
   publication_date: '2023-06-01'
-  type: article
+  type: conference-abstract
   citation_count: 0
 - openalex_id: W4361857238
   doi: 10.1007/978-3-031-29783-0_2
@@ -154,7 +154,7 @@ works:
     in extended pedigrees from population isolates
   publication_date: '2020-02-24'
   type: article
-  citation_count: 38
+  citation_count: 41
 - openalex_id: W3004412340
   doi: 10.1126/sciadv.aay2739
   title: The physiological effects of noninvasive brain stimulation fundamentally
@@ -182,7 +182,7 @@ works:
   title: Understanding the Hidden Complexity of Latin American Population Isolates
   publication_date: '2018-10-25'
   type: article
-  citation_count: 67
+  citation_count: 65
 - openalex_id: W2896463690
   doi: 10.1097/wnp.0000000000000528
   title: 'Intranetwork and Internetwork Effects of Navigated Transcranial Magnetic
@@ -190,14 +190,14 @@ works:
     Prefrontal Cortex: A Combined rTMS–fMRI Approach'
   publication_date: '2018-10-18'
   type: article
-  citation_count: 22
+  citation_count: 21
 - openalex_id: W2751501952
   doi: 10.1212/wnl.0000000000004533
   title: Subjective memory complaints in preclinical autosomal dominant Alzheimer
     disease
   publication_date: '2017-09-07'
   type: article
-  citation_count: 32
+  citation_count: 33
 - openalex_id: W2765947284
   doi: 10.1016/j.jalz.2017.06.097
   title: '[P1–030]: RELATIONSHIPS BETWEEN MEMORY FUNCTION, TAU PATHOLOGY AND FUNCTIONAL
@@ -220,13 +220,13 @@ works:
     bipolar I disorder patients compared with unmedicated patients and healthy subjects
   publication_date: '2017-02-01'
   type: article
-  citation_count: 86
+  citation_count: 85
 - openalex_id: W2533873482
   doi: 10.1016/j.jaac.2016.09.085
   title: 2.19 NEUROANATOMICAL CHARACTERIZATION OF AFFECTED AND UNAFFECTED ADOLESCENTS
     OF BIPOLAR PARENTS AND CONTROLS
   publication_date: '2016-10-01'
-  type: article
+  type: conference-abstract
   citation_count: 0
 - openalex_id: W2212893498
   doi: 10.1073/pnas.1513752113
@@ -234,7 +234,7 @@ works:
     human brain
   publication_date: '2015-12-28'
   type: article
-  citation_count: 134
+  citation_count: 136
 - openalex_id: W2219586409
   doi: 10.1073/pnas.1513525113
   title: Genetic contributions to circadian activity rhythm and sleep pattern phenotypes
@@ -247,13 +247,13 @@ works:
   title: Evaluation of Multiband EPI Acquisitions for Resting State fMRI
   publication_date: '2015-09-16'
   type: article
-  citation_count: 117
+  citation_count: 118
 - openalex_id: W2212096975
   doi: 10.3233/jad-150214
   title: Successful Scene Encoding in Presymptomatic Early-Onset Alzheimer’s Disease
   publication_date: '2015-08-11'
   type: article
-  citation_count: 8
+  citation_count: 9
 - openalex_id: W2474108802
   doi: 10.1016/j.jalz.2015.06.972
   title: 'P3‐104: Associations between subjective memory complaints and hippocampal
@@ -280,7 +280,7 @@ works:
     of Extended Pedigrees
   publication_date: '2014-02-12'
   type: article
-  citation_count: 126
+  citation_count: 106
 - openalex_id: W2889969493
   doi: 10.13140/2.1.1951.9363
   title: COMPUTERIZED RADIOLOGY SCHEDULING SUPPORT USING A RULES ENGINE
@@ -344,7 +344,7 @@ works:
     Psiquiatría del Dr. Andrés Correa, Universidad de Antioquia, 2010.
   publication_date: '2010-09-01'
   type: article
-  citation_count: 7
+  citation_count: 6
 - openalex_id: W7206943295
   doi: null
   title: Differences in Functional Magnetic Resonance Imaging of Bipolar Patients
