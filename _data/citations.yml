@@ -1,10 +1,10 @@
 openalex:
   author_id: A5073888048
   author_name: Gabriel Castrillón
-  citation_count: 1457
-  works_count: 81
-  retrieved_works_count: 50
-  updated_at: '2026-11-30T15:28:03Z'
+  citation_count: 1466
+  works_count: 82
+  retrieved_works_count: 51
+  updated_at: '2026-12-07T15:22:25Z'
 works:
 - openalex_id: W7237106551
   doi: 10.64898/2026.11.17.26368289
@@ -91,7 +91,7 @@ works:
   title: BOLD signal changes can oppose oxygen metabolism across the human cortex
   publication_date: '2025-12-16'
   type: article
-  citation_count: 73
+  citation_count: 76
 - openalex_id: W4404334434
   doi: 10.1162/netn_a_00425
   title: The control costs of human brain dynamics
@@ -104,7 +104,7 @@ works:
     cortex during visual stimulation
   publication_date: '2024-10-12'
   type: preprint
-  citation_count: 4
+  citation_count: 3
 - openalex_id: W4392132926
   doi: 10.1016/j.psyneuen.2024.107003
   title: Sympathovagal quotient and resting-state functional connectivity of control
@@ -118,7 +118,15 @@ works:
     and cognition
   publication_date: '2023-12-13'
   type: article
-  citation_count: 117
+  citation_count: 118
+- openalex_id: W7247529439
+  doi: null
+  title: 'Decreased functional integration in higher-order associationaAreas in individuals
+    with Autosomal-Dominant Alzheimer''s Disease: findings from the Colombia-Boston
+    (COLBOS) Biomarker study'
+  publication_date: '2023-06-16'
+  type: article
+  citation_count: 0
 - openalex_id: W4380894046
   doi: 10.1002/alz.068199
   title: 'Decreased functional integration in higher‐order association areas in individuals
@@ -161,7 +169,7 @@ works:
     differ across the human cortex
   publication_date: '2020-01-31'
   type: article
-  citation_count: 131
+  citation_count: 132
 - openalex_id: W2982074655
   doi: 10.21500/20112084.3971
   title: 'Rostral Middle Frontal Volumetric Differences in Bipolar Offspring versus
@@ -220,7 +228,7 @@ works:
     bipolar I disorder patients compared with unmedicated patients and healthy subjects
   publication_date: '2017-02-01'
   type: article
-  citation_count: 85
+  citation_count: 87
 - openalex_id: W2533873482
   doi: 10.1016/j.jaac.2016.09.085
   title: 2.19 NEUROANATOMICAL CHARACTERIZATION OF AFFECTED AND UNAFFECTED ADOLESCENTS
@@ -234,7 +242,7 @@ works:
     human brain
   publication_date: '2015-12-28'
   type: article
-  citation_count: 136
+  citation_count: 137
 - openalex_id: W2219586409
   doi: 10.1073/pnas.1513525113
   title: Genetic contributions to circadian activity rhythm and sleep pattern phenotypes
@@ -247,7 +255,7 @@ works:
   title: Evaluation of Multiband EPI Acquisitions for Resting State fMRI
   publication_date: '2015-09-16'
   type: article
-  citation_count: 118
+  citation_count: 119
 - openalex_id: W2212096975
   doi: 10.3233/jad-150214
   title: Successful Scene Encoding in Presymptomatic Early-Onset Alzheimer’s Disease
@@ -280,7 +288,7 @@ works:
     of Extended Pedigrees
   publication_date: '2014-02-12'
   type: article
-  citation_count: 106
+  citation_count: 107
 - openalex_id: W2889969493
   doi: 10.13140/2.1.1951.9363
   title: COMPUTERIZED RADIOLOGY SCHEDULING SUPPORT USING A RULES ENGINE
